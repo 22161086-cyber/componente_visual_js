@@ -1,59 +1,50 @@
- Actividad 3 - Modal Reutilizable JS
+-Componente Visual: Modal Reutilizable JS
 
-Portada
+Este es un componente web dinámico desarrollado con HTML5, CSS3 y JavaScript vanilla que permite mostrar ventanas emergentes (modales) personalizadas e interactivas sin depender de librerías externas.
 
-Nombre: Litzi Teresa Gonzalez Cruz
-Escuela: Instituto Tecnológico Oaxaca
-Materia:Programación Web
-Componente: Modal Reutilizable JS
+- Características
+Reutilizable:** Una sola función controla múltiples tipos de mensajes (Información, Advertencia, Éxito, etc.).
+ Animaciones fluidas: Transición de entrada y salida integrada mediante clases de CSS.
+ Fácil integración: Se adapta rápidamente a cualquier proyecto web estructurado.
 
- ¿Qué problema resuelve?
+- Estructura del Proyecto
+El proyecto está organizado de la siguiente manera:
+ `index.html` - Estructura principal con los botones de acción.
+ `css/componente.css` - Estilos visuales del contenedor y de los modales.
+ `js/componente.js` - Lógica en JavaScript para generar e inyectar el modal en el DOM.
+ `img/` - Carpeta para el almacenamiento de recursos visuales y capturas.
 
-Este componente resuelve el problema de mostrar mensajes importantes y críticos al usuario mediante una ventana modal interactiva centrada en la pantalla. 
+- Cómo Utilizarlo
 
-En lugar de usar alertas nativas del navegador que interrumpen la experiencia o pequeñas notificaciones que pasan desapercibidas, este componente bloquea el fondo de la pantalla con una capa oscura translúcida, obligando al usuario a interactuar con el mensaje (ya sea de información, advertencia o éxito) y cerrarlo conscientemente mediante un botón personalizado.
-
-Instalación
-
-Para utilizar este componente en cualquier proyecto web, se deben enlazar los archivos de estilos CSS y la lógica de JavaScript dentro de tu estructura HTML:
+Para desplegar un modal en pantalla, se debe invocar la función `mostrarModal()` pasando los parámetros correspondientes en tus elementos HTML:
 
 ```html
-<link rel="stylesheet" href="css/componente.css">
-<script src="js/componente.js"></script>
-
-Uso de ejemplos del codigo
-Modal informativo
-<button class="btn btn-primary" onclick="mostrarModal('Información', 'Este es un modal informativo reutilizable.', 'Entendido')">
-    Abrir modal informativo
+<button onclick="mostrarModal('Tu Título', 'Tu mensaje personalizado aquí', 'TextoBotón')">
+    Abrir Modal
 </button>
-Modal de advertencias 
-<button class="btn btn-primary" onclick="mostrarModal('Advertencia', 'Debes revisar los datos antes de continuar.', 'Revisar')">
-    Abrir modal de advertencia
-</button>
-Modal exitosa
-<button class="btn btn-primary" onclick="mostrarModal('Éxito', 'La operación se realizó correctamente.', 'Aceptar')">
-    Abrir modal de éxito
-</button>
- Capturas de pantalla
+Parámetros de la función:
+Título (String): El encabezado que se mostrará en la caja blanca.
 
-Aquí se muestra el funcionamiento de la interfaz principal y el comportamiento de cada ventana modal en acción:
+Mensaje (String): El texto descriptivo o cuerpo de la alerta.
 
-1. Interfaz Principal del Proyecto
+Texto del Botón (String): (Opcional) Texto del botón de cierre. Por defecto es "Entendido".
+
+. Interfaz Principal del Proyecto
 Alineación central de la librería visual con sus tres botones activos.
-[Interfaz Principal](img/Imagen.png)
+![Interfaz Principal](img/imagen.jpg)
 
-2. Modal Informativo en Funcionamiento
+. Modal Informativo en Funcionamiento
 Ventana emergente que se activa al dar clic en el primer botón.
-[Modal Informativo](img/Imagen1.png)
+![Modal Informativo](img/imagen1.jpg)
 
- 3. Modal de Advertencia en Funcionamiento
+. Modal de Advertencia en Funcionamiento
 Ventana de alerta con mensaje de revisión y botón personalizado.
-[Modal de Advertencia](img/Imagen2.png)
+![Modal de Advertencia](img/imagen2.jpg)
 
-4. Modal de Éxito en Funcionamiento
+. Modal de Éxito en Funcionamiento
 Ventana de confirmación que notifica que la operación fue correcta.
-[Modal de Éxito](img/Imagen3.png)
+![Modal de Éxito](img/imagen3.jpg)
 
- 5. Estructura de Carpetas y Consola Limpia
+. Estructura de Carpetas y Consola Limpia
 Evidencia de la organización del código y el correcto enlazado sin errores.
-[Estructura y Consola](img/Imagen4.png)
+![Estructura y Consola](img/imagen4.jpg)
